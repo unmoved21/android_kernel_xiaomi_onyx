@@ -71,6 +71,7 @@ struct ufs_qcom_phy {
 	struct clk *rx_iface_clk;
 	bool is_iface_clk_enabled;
 	struct clk *ref_clk_src;
+	struct clk *symbol_mux_xo_clk;
 	struct clk *ref_clk_parent;
 	struct clk *ref_clk;
 	struct clk *ref_aux_clk;
